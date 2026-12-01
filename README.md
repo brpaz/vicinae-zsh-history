@@ -50,12 +50,14 @@ Select a command and press Enter to paste it into the currently active applicati
 ### Edit Command
 
 Select a command and press Cmd+E to open an edit form where you can modify the command before pasting or copying it. This is useful for:
+
 - Adjusting file paths
 - Changing command arguments
 - Fixing typos in historical commands
 - Customizing commands for the current context
 
 In the edit form:
+
 - Press Cmd+Enter to paste the edited command
 - Press Cmd+C to copy the edited command to clipboard
 
